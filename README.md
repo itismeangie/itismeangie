@@ -2,8 +2,6 @@
 
 I’m a **computational biologist** and **postdoctoral researcher at TU Darmstadt**, where I study **melanoma**.
 
-I use **R and Python** to analyse gene expression in individual cells and across patient cohorts. My work combines multi-omics analysis with experimental validation to investigate cancer vulnerabilities.
-
 [LinkedIn](https://www.linkedin.com/in/angelina-yershova/) · [ORCID](https://orcid.org/0000-0002-2686-8399)
 
 ## Doctoral research at DKFZ/KiTZ
